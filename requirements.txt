@@ -1,0 +1,5 @@
+google-adk
+firebase-admin>=6.6
+feedparser
+python-dotenv
+google-cloud-aiplatform[agent_engines,adk]>=1.112
